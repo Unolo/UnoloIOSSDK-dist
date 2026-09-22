@@ -26,18 +26,18 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "UnoloIOSSDK",
-            url: "https://github.com/Unolo/UnoloIOSSDK-dist/releases/download/1.0.5/UnoloIOSSDK.xcframework.zip",
-            checksum: "18b0fbac060c3c17b6d143e976b440bb09f354df5429ce66608b09f1306938a3"
+            url: "https://github.com/Unolo/UnoloIOSSDK-dist/releases/download/1.0.7/UnoloIOSSDK.xcframework.zip",
+            checksum: "0c20baccdd33948f58ce9adcd4e6f400eb236410406a0927e21765cfa401a48a"
         ),
         .binaryTarget(
             name: "UnoloAttendance",
-            url: "https://github.com/Unolo/UnoloIOSSDK-dist/releases/download/1.0.5/UnoloAttendance.xcframework.zip",
-            checksum: "01c0a5cc09e2c9abbc1106ec26f94e36d718b7daa734eaedfea168cc2aadd034"
+            url: "https://github.com/Unolo/UnoloIOSSDK-dist/releases/download/1.0.7/UnoloAttendance.xcframework.zip",
+            checksum: "7fd1866245f76a3676aae402c5c5beb330f3ad0146697b50f75b0eaa1ebb98cf"
         ),
         .binaryTarget(
             name: "UnoloCustomClient",
-            url: "https://github.com/Unolo/UnoloIOSSDK-dist/releases/download/1.0.5/UnoloCustomClient.xcframework.zip",
-            checksum: "5da6080fbc238f74916fc6f1b66806c80d8abaa7b0e2881e5f31eab19dd59a93"
+            url: "https://github.com/Unolo/UnoloIOSSDK-dist/releases/download/1.0.7/UnoloCustomClient.xcframework.zip",
+            checksum: "69574301bcbcad5b7eeb3255304c9bfa16e0e2c50c8effa802edae3083730162"
         ),
     ]
 )
